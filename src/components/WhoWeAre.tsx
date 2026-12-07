@@ -184,7 +184,7 @@ const WhoWeAre = () => {
             transition={{ delay: 0.16, duration: 0.68, ease: [0.22, 1, 0.36, 1] }}
             className="sc-sans text-slate-500 text-base sm:text-lg max-w-xl leading-relaxed"
           >
-            At OmVerse, we combine technical expertise, advanced testing methods, and field experience to deliver reliable soil testing, material testing, and construction quality solutions across India. We bridge the gap between engineering precision and on-site execution to support safe and successful infrastructure development.
+            At OmVindhya, we combine technical expertise, advanced testing methods, and field experience to deliver reliable soil testing, material testing, and construction quality solutions across India. We bridge the gap between engineering precision and on-site execution to support safe and successful infrastructure development.
           </motion.p>
         </div>
 

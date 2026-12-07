@@ -17,9 +17,9 @@ const stagger: Variants = {
 
 // Stats row
 const stats = [
-  { value: "900+",  label: "Projects Completed" },
-  { value: "400+", label: "Satisfied Clients" },
-  { value: "4+ Years",    label: "Industry Experience" },
+  { value: "10+",  label: "Projects Completed" },
+  { value: "15+", label: "Satisfied Clients" },
+  { value: "2+ Years",    label: "Industry Experience" },
   { value: "24/7", label: "Technical Support" },
 ];
 

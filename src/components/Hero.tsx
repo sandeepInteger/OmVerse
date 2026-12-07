@@ -147,7 +147,7 @@ const Hero = () => {
           {/* Subtext */}
           <motion.p {...fadeUp(0.3)}
             className="hero-sans text-[15.5px] leading-[1.75] text-slate-500 max-w-[440px] m-0">
-            OmVerse delivers reliable soil testing, material testing, and construction quality assessment services in Guwahati, Assam. With advanced technology, expert engineers, and precise analysis, we help ensure safer foundations, stronger structures, and successful infrastructure projects.
+            OmVindhya delivers reliable soil testing, material testing, and construction quality assessment services in Bihar. With advanced technology, expert engineers, and precise analysis, we help ensure safer foundations, stronger structures, and successful infrastructure projects.
           </motion.p>
 
           {/* CTAs */}

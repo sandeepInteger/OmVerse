@@ -5,9 +5,9 @@ import { useEffect, useRef } from "react"
 
 /* ── Data ────────────────────────────────────────────────────────────────── */
 const STATS = [
-  { value: 900,    suffix: "+",  label: "Projects Completed",    decimals: 0 },
-  { value: 400,   suffix: "+",  label: "Clients Served",  decimals: 0 },
-  { value: 4,  suffix: "+",  label: "Years of Experience",     decimals: 0 },
+  { value: 10,    suffix: "+",  label: "Projects Completed",    decimals: 0 },
+  { value: 15,   suffix: "+",  label: "Clients Served",  decimals: 0 },
+  { value: 2,  suffix: "+",  label: "Years of Experience",     decimals: 0 },
 ]
 
 /* ── Animated counter ────────────────────────────────────────────────────── */
