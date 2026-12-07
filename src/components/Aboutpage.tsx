@@ -10,16 +10,16 @@ import { ghostButton, primaryButton } from "@/lib/styles";
 import { usePageMeta } from "@/lib/usePageMeta";
 
 const AboutPage = () => {
-  usePageMeta("About Us", "Learn about OmVerse — a soil, material and construction testing partner focused on accurate results and reliable reports.");
+  usePageMeta("About Us", "Learn about Omvi Lab — a soil, material and construction testing partner focused on accurate results and reliable reports.");
 
   return (
     <div className="w-full bg-[#f8faff]">
       <PageHero
         crumbs={[{ label: "Home", to: "/" }, { label: "About" }]}
-        badge={<Eyebrow>About OmVerse</Eyebrow>}
+        badge={<Eyebrow>About Omvi Lab</Eyebrow>}
         title="Precision testing for"
         highlight="safer construction"
-        description="OmVerse combines field expertise, a well-equipped laboratory and IS-standard test methods to give engineers, contractors and developers results they can build on."
+        description="Omvi Lab combines field expertise, a well-equipped laboratory and IS-standard test methods to give engineers, contractors and developers results they can build on."
         actions={
           <>
             <Link to="/contact" className={primaryButton}>Talk to Our Team</Link>

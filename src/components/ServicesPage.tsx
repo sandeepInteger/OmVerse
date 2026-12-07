@@ -22,7 +22,7 @@ const PROCESS = [
 ];
 
 const ServicesPage = () => {
-  usePageMeta("Services", "Soil, material and construction material testing services from OmVerse.");
+  usePageMeta("Services", "Soil, material and construction material testing services from Omvi Lab.");
 
   return (
     <div className="w-full bg-[#f8faff]">

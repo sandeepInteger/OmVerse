@@ -94,7 +94,7 @@ const CTABanner = () => {
               variants={fadeUp}
               className="text-slate-400 text-base leading-relaxed max-w-md"
             >
-             OmVerse provides accurate soil testing, material testing, and construction quality analysis with expert technical support and reliable reporting for every stage of your project.
+             Omvi Lab provides accurate soil testing, material testing, and construction quality analysis with expert technical support and reliable reporting for every stage of your project.
             </motion.p>
 
             {/* Buttons */}

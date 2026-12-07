@@ -279,7 +279,7 @@ export default function VisionMission() {
           {/* Quote text */}
           <p className="vm-serif relative text-2xl sm:text-3xl lg:text-[2.15rem] text-white leading-snug tracking-tight max-w-2xl"
             style={{ textShadow: "0 2px 40px rgba(99,102,241,0.35)" }}>
-            To work hard every day to make OmVerse the most respected
+            To work hard every day to make Omvi Lab the most respected
             products, solutions and services brand in the industry.
           </p>
 
@@ -288,7 +288,7 @@ export default function VisionMission() {
             <span className="block h-px w-14"
               style={{ background: "linear-gradient(90deg, transparent, rgba(129,140,248,0.7))" }} />
             <span className="vm-sans text-indigo-300 text-[11px] font-semibold tracking-[0.26em] uppercase">
-              OmVerse Testing and Engineering Services
+              Omvi Lab Testing and Engineering Services
             </span>
             <span className="block h-px w-14"
               style={{ background: "linear-gradient(90deg, rgba(129,140,248,0.7), transparent)" }} />

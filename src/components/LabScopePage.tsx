@@ -262,7 +262,7 @@ function MaterialCard({ group, material, tests, defaultOpen }: { group: string; 
 
 /* ═══════════════════════════════════════════════════════════════════════════ */
 const LabScopePage = () => {
-  usePageMeta("Lab Scope", "Search every test in the OmVerse laboratory scope by material, parameter or IS code, with testing range and measurement uncertainty.");
+  usePageMeta("Lab Scope", "Search every test in the Omvi Lab laboratory scope by material, parameter or IS code, with testing range and measurement uncertainty.");
   const [query, setQuery] = useState("");
   const [discipline, setDiscipline] = useState(ALL);
   const [location, setLocation] = useState(ALL);

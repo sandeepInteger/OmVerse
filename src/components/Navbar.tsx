@@ -156,7 +156,7 @@ function MobileNavBlock() {
               <div className="flex items-center justify-between px-5 h-16 border-b border-slate-100">
                 <Link to="/" onClick={() => setMobileOpen(false)} className="flex items-center gap-2">
                   <img src="/logo.png" alt="" className="w-7 h-7" />
-                  <span className="text-slate-900 font-extrabold text-sm">OmVerse</span>
+                  <span className="text-slate-900 font-extrabold text-sm">Omvi Lab</span>
                 </Link>
                 <button onClick={() => setMobileOpen(false)} aria-label="Close menu"
                   className="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-100 text-slate-500 transition-colors">
@@ -307,7 +307,7 @@ const Navbar = () => {
               </div>
               <div className="leading-none">
                 <span className="text-slate-900 font-extrabold text-[15px] tracking-tight block">
-                  OmVerse
+                  Omvi Lab
                 </span>
                 <span className="text-blue-500 text-[10px] font-semibold tracking-widest uppercase">
                   Services Inc.

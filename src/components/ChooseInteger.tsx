@@ -111,7 +111,7 @@ const ChooseInteger = () => {
             variants={fadeUp}
             className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-slate-900 tracking-tight leading-[1.05]"
           >
-            Why choose OmVerse?
+            Why choose Omvi Lab?
           </motion.h2>
           <motion.p
             variants={fadeUp}
